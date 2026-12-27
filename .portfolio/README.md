@@ -4,4 +4,4 @@ Projeto de estudo em Django para cadastro e avaliação de pontos turísticos, c
 
 ## Tags
 
-Python, Django, Django REST Framework, MySQL, Docker, Turismo
+Python, Django, Django REST Framework, MySQL, Docker, Pillow
